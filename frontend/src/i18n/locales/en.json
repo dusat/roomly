@@ -1,0 +1,157 @@
+{
+  "home": {
+    "modals": {
+      "roomDetailTitle": "Room details #{{id}}",
+      "reservationTitle": "Room reservation #{{id}}"
+    },
+    "reservation": {
+      "unavailableInDemo": "Reservations are not available in demo mode"
+    },
+    "results": {
+      "title": "Available rooms",
+      "errorLoading": "Error while loading rooms.",
+      "allAvailableHint": "Showing all available rooms",
+      "personsBadge": "People: {{count}}",
+      "pageInfo": "Page {{page}} / {{total}}",
+      "empty": {
+        "withRange": "No room is available for the specified number of people at this time.",
+        "withoutRange": "No rooms are available."
+      }
+    },
+    "hero": {
+      "title": "Find an available room",
+      "subtitle": "Choose a time and we’ll show you available rooms. You can complete a reservation in just a few clicks.",
+      "badges": {
+        "largeSelection": "Large selection",
+        "fastSearch": "Fast search",
+        "easyReservation": "Easy reservation"
+      }
+    },
+    "search": {
+      "fields": {
+        "from": "From",
+        "to": "To",
+        "persons": "People"
+      },
+      "errors": {
+        "toAfterFrom": "The “To” time must be after “From”."
+      },
+      "actions": {
+        "findAvailable": "Find available"
+      }
+    },
+    "roomCard": {
+      "badges": {
+        "capacity": "Capacity: {{count}}",
+        "equipment": "Equipment: {{items}}",
+        "noEquipment": "No equipment"
+      },
+      "actions": {
+        "detail": "Details",
+        "reserve": "Reserve"
+      },
+      "enums": {
+        "equipment": {
+          "TV": "TV",
+          "FRIDGE": "Fridge",
+          "WASHING_MACHINE": "Washing machine"
+        }
+      }
+    },
+    "sortFilter": {
+      "button": {
+        "label": "Sort"
+      },
+      "sections": {
+        "sorting": "Sorting",
+        "equipment": "Equipment"
+      },
+      "sortingOptions": {
+        "ID": "Default",
+        "CAPACITY_ASC": "Capacity ↑",
+        "CAPACITY_DESC": "Capacity ↓"
+      },
+      "equipmentOptions": {
+        "TV": "TV",
+        "WASHING_MACHINE": "Washing machine",
+        "FRIDGE": "Fridge"
+      },
+      "actions": {
+        "reset": "Reset"
+      }
+    }
+  },
+  "roomDetail": {
+    "image": {
+      "unavailable": "Image is not available"
+    },
+    "sections": {
+      "main": "Main information",
+      "features": "Features",
+      "equipment": "Equipment"
+    },
+    "labels": {
+      "location": "Location",
+      "capacity": "Capacity",
+      "buildingType": "Building type",
+      "floor": "Floor",
+      "elevator": "Elevator",
+      "airConditioning": "Air conditioning",
+      "wheelchairAccess": "Wheelchair access"
+    },
+    "values": {
+      "yes": "Yes",
+      "no": "No",
+      "unknown": "—",
+      "capacityPersons": "{{count}} people"
+    },
+    "empty": {
+      "noSpecialEquipment": "No special equipment"
+    },
+    "enums": {
+      "buildingType": {
+        "APARTMENT_BUILDING": "Apartment building",
+        "FAMILY_HOUSE": "Family house",
+        "OTHER": "Other"
+      },
+      "equipment": {
+        "TV": "TV",
+        "FRIDGE": "Fridge",
+        "WASHING_MACHINE": "Washing machine"
+      }
+    }
+  },
+  "common": {
+    "featureUnavailable": {
+      "title": "Demo mode",
+      "message": "This feature is not available in demo mode",
+      "hint": "This is only a showcase of the frontend source code, not a fully functional application.",
+      "alertTitle": "Why is this the case?",
+      "actions": {
+        "backHome": "Back to search"
+      }
+    },
+    "room": {
+      "titleWithNumber": "Room {{id}}"
+    }
+  },
+  "pages": {
+    "notFound": {
+      "title": "404 – Page not found",
+      "message": "The link is probably incorrect or the page no longer exists.",
+      "actions": {
+        "backHome": "Back to home"
+      }
+    }
+  },
+  "layout": {
+    "appShell": {
+      "brand": "Roomly",
+      "actions": {
+        "myReservations": "My reservations",
+        "login": "Sign in"
+      },
+      "language": "Language"
+    }
+  }
+}

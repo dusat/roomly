@@ -1,0 +1,157 @@
+{
+  "home": {
+    "modals": {
+      "roomDetailTitle": "Detail pokoje číslo {{id}}",
+      "reservationTitle": "Rezervace pokoje číslo {{id}}"
+    },
+    "reservation": {
+      "unavailableInDemo": "Rezervace není v demo režimu dostupná"
+    },
+    "results": {
+      "title": "Dostupné pokoje",
+      "errorLoading": "Chyba při načítání místností.",
+      "allAvailableHint": "Zobrazuji všechny dostupné pokoje",
+      "personsBadge": "Osoby: {{count}}",
+      "pageInfo": "Strana {{page}} / {{total}}",
+      "empty": {
+        "withRange": "V tomto čase není pro zadaný počet osob dostupný žádný pokoj.",
+        "withoutRange": "Nejsou k dispozici žádné dostupné pokoje."
+      }
+    },
+    "hero": {
+      "title": "Najděte volný pokoj",
+      "subtitle": "Vyberte čas a zobrazíme dostupné pokoje. Rezervaci zvládnete během pár kliknutí.",
+      "badges": {
+        "largeSelection": "Obrovský výběr",
+        "fastSearch": "Rychlé vyhledávání",
+        "easyReservation": "Jednoduchá rezervace"
+      }
+    },
+    "search": {
+      "fields": {
+        "from": "Od",
+        "to": "Do",
+        "persons": "Počet osob"
+      },
+      "errors": {
+        "toAfterFrom": "Čas „Do“ musí být po „Od“"
+      },
+      "actions": {
+        "findAvailable": "Najít dostupné"
+      }
+    },
+    "roomCard": {
+      "badges": {
+        "capacity": "Kapacita: {{count}}",
+        "equipment": "Vybavení: {{items}}",
+        "noEquipment": "Bez vybavení"
+      },
+      "actions": {
+        "detail": "Detail",
+        "reserve": "Rezervovat"
+      },
+      "enums": {
+        "equipment": {
+          "TV": "TV",
+          "FRIDGE": "Lednice",
+          "WASHING_MACHINE": "Pračka"
+        }
+      }
+    },
+    "sortFilter": {
+      "button": {
+        "label": "Seřadit"
+      },
+      "sections": {
+        "sorting": "Řazení",
+        "equipment": "Vybavení"
+      },
+      "sortingOptions": {
+        "ID": "Výchozí",
+        "CAPACITY_ASC": "Kapacita ↑",
+        "CAPACITY_DESC": "Kapacita ↓"
+      },
+      "equipmentOptions": {
+        "TV": "TV",
+        "WASHING_MACHINE": "Pračka",
+        "FRIDGE": "Lednice"
+      },
+      "actions": {
+        "reset": "Reset"
+      }
+    }
+  },
+  "roomDetail": {
+    "image": {
+      "unavailable": "Obrázek není dostupný"
+    },
+    "sections": {
+      "main": "Hlavní informace",
+      "features": "Vlastnosti",
+      "equipment": "Vybavení"
+    },
+    "labels": {
+      "location": "Lokalita",
+      "capacity": "Kapacita",
+      "buildingType": "Typ budovy",
+      "floor": "Poschodí",
+      "elevator": "Výtah",
+      "airConditioning": "Klimatizace",
+      "wheelchairAccess": "Bezbariérový přístup"
+    },
+    "values": {
+      "yes": "Ano",
+      "no": "Ne",
+      "unknown": "—",
+      "capacityPersons": "{{count}} osob"
+    },
+    "empty": {
+      "noSpecialEquipment": "Žádné speciální vybavení"
+    },
+    "enums": {
+      "buildingType": {
+        "APARTMENT_BUILDING": "Bytový dům",
+        "FAMILY_HOUSE": "Rodinný dům",
+        "OTHER": "Jiný"
+      },
+      "equipment": {
+        "TV": "TV",
+        "FRIDGE": "Lednice",
+        "WASHING_MACHINE": "Pračka"
+      }
+    }
+  },
+  "common": {
+    "featureUnavailable": {
+      "title": "Demo režim",
+      "message": "Tato funkcionalita není v demo režimu dostupná",
+      "hint": "Jedná se pouze o ukázku frontendové části zdrojového kódu, nikoliv o funkční aplikaci.",
+      "alertTitle": "Proč tomu tak je?",
+      "actions": {
+        "backHome": "Zpět na vyhledávání"
+      }
+    },
+    "room": {
+      "titleWithNumber": "Pokoj číslo {{id}}"
+    }
+  },
+  "pages": {
+    "notFound": {
+      "title": "404 – Stránka nenalezena",
+      "message": "Odkaz je nejspíš špatně nebo stránka už neexistuje.",
+      "actions": {
+        "backHome": "Zpět na úvod"
+      }
+    }
+  },
+  "layout": {
+    "appShell": {
+      "brand": "Roomly",
+      "actions": {
+        "myReservations": "Moje rezervace",
+        "login": "Přihlásit"
+      },
+      "language": "Jazyk"
+    }
+  }
+}
